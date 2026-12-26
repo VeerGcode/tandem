@@ -2,6 +2,10 @@
 
 Verified service hours. Hosts post events, volunteers scan a QR code, and hosts approve the hours.
 
+## Why I built it
+
+I wanted to make community service easier to organize and verify. Tracking volunteer hours can be a fragmented process, often involving paper forms, manual approvals, or separate systems. I built Tandem to bring event signups, QR-based attendance tracking, and hour verification into one platform.
+
 ## Run it
 
 ```
